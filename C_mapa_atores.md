@@ -455,3 +455,5 @@ O mapa para no diagnóstico. O ganho de confiança depende de quatro atos humano
 | Diagramas | Cebola + mapa de influência tipado |
 | Incerteza | A/M/B; "segundo S-17"; remissão à v3 |
 | Fecho | Diagnóstico e próximos passos de evidência; sem redesenho (to-be fica para o Service Blueprint, Aula 04) |
+
+**Rastreio para o transcript (`C_grill_transcript.md`).** Rodadas 1–3 (Q1–Q16): método, propósito, entregável, incerteza, fronteira, detalhamento, sistemas, eixos, vozes críticas, diagramas, atores-chave, incentivos, hipóteses H1–H5, temporalidade, fecho e tamanho. Rodada 4 (Q17–Q21): usuários diretos e linha de frente (U1–U4, O1–O8), mantendo U2, U3 e U4 separados. Rodada 5 (Q22–Q25): CAIXA desdobrada em G1 e G2, MTE como bloco G3, CODEFAT/FAT como G4, PI-69 fora da matriz. Rodada 6 (Q26–Q29): TCU como ator-chave, ouvidorias agrupadas (C2), PF (C3), controle latente (C4). Rodada 7 (Q30–Q34): Dataprev e motor (F1), terceirizada sem nome e Speedmais fora (F2), tecnologia e bases (F3, F4), intermediários (I1–I4), Congresso e Judiciário (N1, N2). Rodada 8 (Q35–Q39): vozes críticas (V1–V4), adversos (X1–X3) e encerramento.
