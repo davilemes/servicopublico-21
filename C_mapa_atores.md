@@ -47,6 +47,8 @@ Partindo do cidadão e expandindo em círculos, nas sete categorias do slide 34,
 
 ### 1. Usuários diretos
 
+> **Decisão do grill (Q17, Q18):** o trabalhador formal é ator-chave, e os vulneráveis ficam em **três subgrupos separados** (U2, U3, U4), e não num bloco único "vulneráveis", porque a barreira de cada um é diferente: canal inexistente, navegação e contestação.
+
 | # | Ator | IDs v3 | Papel na jornada | O que ganha/perde com o recontato | Conf. |
 |---|---|---|---|---|---|
 | U1 | **Trabalhador formal** requerente/beneficiário | AT-01 | Requer no gov.br/CTPS Digital; liga para o 0207 para saber da parcela; é mandado ao MTE quando há bloqueio; religa, vai ao 158, ao posto ou ao Judiciário | Perde tempo, renda (benefício é de subsistência) e confiança; o recontato é custo **dele** | A (existência e papel); B (uso da URA, segundo S-17) |
@@ -55,6 +57,8 @@ Partindo do cidadão e expandindo em círculos, nas sete categorias do slide 34,
 | U4 | **Vítima de uso indevido do CPF** | AT-63 | Pode descobrir a fraude ao consultar e encontrar bloqueio ou benefício já pago | O canal informa a situação, mas não abre contestação [INFERÊNCIA] | B |
 
 ### 2. Operadores e linha de frente
+
+> **Decisão do grill (Q19, Q20, Q21):** a URA é nó do diagrama, fora da matriz; N1 e N2 são atores separados por terem incentivos diferentes; 158, SRTE/SINE e back-office do MTE sobem para **interesse alto** por serem o destino do "procure o MTE"; os outros canais da CAIXA formam uma única rota de transbordo.
 
 | # | Ator | IDs v3 | Papel na jornada | Relação com o recontato | Conf. |
 |---|---|---|---|---|---|
@@ -69,6 +73,8 @@ Partindo do cidadão e expandindo em círculos, nas sete categorias do slide 34,
 
 ### 3. Gestores e decisores
 
+> **Decisão do grill (Q22 a Q25):** a CAIXA foi **desdobrada em dois atores** (pagador × telesserviços), porque um responde pelo pagamento e o outro pelo canal; o MTE gestor é um bloco único; o FAT foi fundido ao CODEFAT; o julgamento do recurso ficou como **papel sem titular (PI-69)**, sem atribuição provisória às SRTE, porque "analisar" não é "decidir".
+
 | # | Ator | IDs v3 | Papel | Conf. |
 |---|---|---|---|---|
 | G1 | **CAIXA — agente pagador** (Superintendência Nacional de Benefícios Sociais) | AT-26 | Paga as modalidades do C07; recebe lotes da Dataprev; **atende os bloqueados** por obrigação contratual (C07, 5.3.23.5); tem o **único poder contratual de bloqueio individual por indício**, reversível pelo MTE; **não decide** o direito. Remunerada a R$ 2,25 por parcela; o C07 a autoriza a usar dados dos beneficiários para ofertas (cl. 10.3, T-12) | A |
@@ -79,6 +85,8 @@ Partindo do cidadão e expandindo em círculos, nas sete categorias do slide 34,
 
 ### 4. Órgãos de controle e regulação
 
+> **Decisão do grill (Q26 a Q29):** o TCU é **ator-chave** apesar de não tratar da URA (base da H5); ouvidorias, CGU e BC/CMN foram **agrupados** porque a incidência do novo SAC sobre o 0207 está pendente; o controle latente entra como bloco, para não cair na armadilha de descartar os órgãos de controle.
+
 | # | Ator | IDs v3 | Papel | Conf. |
 |---|---|---|---|---|
 | C1 | **TCU** | AT-48 | Acórdãos 1621/2026, 1114/2025, 135/2024: fraudes em contratos de trabalho, duplicidade Empregador Web × eSocial associada a bloqueios e recursos, base de conhecimento de atendentes do SINE, governança do contrato Dataprev. Nas partes lidas, **não trata da URA CAIXA** | A (notícia e trechos); inteiro teor bloqueado (L-12) |
@@ -88,6 +96,8 @@ Partindo do cidadão e expandindo em círculos, nas sete categorias do slide 34,
 
 ### 5. Fornecedores
 
+> **Decisão do grill (Q30 a Q32):** a Dataprev entra junto com o motor que opera, como ator-chave; a terceirizada entra **sem nome e com interesse incerto**, e a Speedmais fica fora por falta de vínculo demonstrado com o 0207.
+
 | # | Ator | IDs v3 | Papel | Conf. |
 |---|---|---|---|---|
 | F1 | **Dataprev** e o **motor de decisão** que opera: SD Transacional/BGSD (aferição automática [PROV-R], emissão de parcelas e lotes) e Análise de Riscos SD (indícios e bloqueio integrado) | AT-23, AT-36, AT-37 | Executora contratada (D20). Nas normas examinadas, **sem atribuição específica**. Efeito decisório **mediado por sistema** [INTERPRETAÇÃO]. Quem autoriza cada bloqueio: **não localizado** (L-11) | A (contrato); M (aferição); B (autorização) |
@@ -96,6 +106,8 @@ Partindo do cidadão e expandindo em círculos, nas sete categorias do slide 34,
 | F4 | **Bases de dados de origem**: Serpro (eSocial), CNIS, Receita Federal (CPF) | AT-24, AT-25, AT-39, AT-40 | Alimentam a aferição. TCU: eSocial com "baixo nível de auditabilidade" | A |
 
 ### 6. Intermediários
+
+> **Decisão do grill (Q33):** advogados e despachantes são listados aqui, mas classificados no **bloco dos adversos** na matriz, porque se beneficiam da complexidade (slide 37).
 
 | # | Ator | IDs v3 | Papel | Conf. |
 |---|---|---|---|---|
@@ -115,6 +127,8 @@ Partindo do cidadão e expandindo em círculos, nas sete categorias do slide 34,
 
 ### 8. Vozes críticas (slide 35)
 
+> **Decisão do grill (Q9, Q35 a Q37):** vozes críticas viram **categoria própria**, com [HIPÓTESE] onde falta evidência e sem pesquisa nova.
+
 A v3 quase não as mapeou. Entram aqui para evitar o "espelho da gestão". Onde não há evidência de atuação sobre **este** serviço, a marca é [HIPÓTESE]; nenhuma pesquisa nova foi feita.
 
 | # | Ator | IDs v3 | Por que importa para o recontato | Conf. |
@@ -125,6 +139,8 @@ A v3 quase não as mapeou. Entram aqui para evitar o "espelho da gestão". Onde 
 | V4 | **Academia** — autoria de S-17 | — (novo; S-17) | Única análise do miolo da URA; ao mesmo tempo voz crítica e fonte única | B |
 
 ### 9. Atores adversos
+
+> **Decisão do grill (Q38):** três adversos em bloco de "sinal invertido", fora dos quadrantes, mantendo a separação entre evidência da PF/TCU e relato da imprensa.
 
 Têm poder operacional para desviar o fluxo; o "interesse" tem sinal invertido.
 
@@ -139,6 +155,8 @@ Têm poder operacional para desviar o fluxo; o "interesse" tem sinal invertido.
 ## Passo 2 — Classificação (Matriz de Mendelow)
 
 ### Eixos redefinidos para o propósito
+
+> **Decisão do grill (Q8):** os eixos de Mendelow foram **redefinidos** em função do propósito do Passo 0 (Q2), o que muda quadrantes em relação à v3 (coluna Δ v3).
 
 - **Poder** = capacidade de **bloquear ou viabilizar** a mudança que reduziria o recontato (normativo, contratual, operacional ou veto).
 - **Interesse** = quanto o ator **ganha ou perde** com a resolução no primeiro contato (ou, inversamente, com o recontato).
