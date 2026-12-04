@@ -1,0 +1,7 @@
+Elaborar um prompt para um assistente de deep research realizar uma pesquisa, utilize o contexto abaixo:
+Quero coletar dados para subsidiar uma tarefa posterior. Quero coletar um contexto para que o assistente de IA na proxima tarefa (grill-me) não fique com pouco contexto.
+O Atendimento ao Seguro-Desemprego pela URA da Caixa é um serviço público em que o cidadão liga, navega menus de voz, é roteado entre canais automatizados e atendentes, e eventualmente obtém uma resposta (status do benefício, agendamento, encaminhamento ao posto físico). A jornada envolve uma diversidade de atores — cidadãos na ponta, operadores, supervisores, auditores, fornecedores de tecnologia, órgãos de controle — e sistemas automatizados na retaguarda. Mapear quem está ali e o papel de cada um é o trabalho.
+
+Você vai mapear os atores desse serviço usando três técnicas complementares — uma de meta-prompt, deep research adversarial, e uma de destilação interativa (sessão /grill-me no Claude Code).
+
+Você vai mapear os atores usando três técnicas complementares — uma de síntese inicial (deep research em um assistente), uma de verificação adversária (segundo assistente confronta o primeiro), e uma de destilação interativa (sessão /grill-me no Claude Code ou outro agente de IA que força você a decidir).
