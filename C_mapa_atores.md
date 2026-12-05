@@ -341,6 +341,51 @@ flowchart LR
   class CID,URA,N1,C158 ciclo;
 ```
 
+### 4.3 Relações de cada ator
+
+Todos os 37 atores do inventário, com suas relações próprias. Tipos: **[N]** normativa; **[C]** contratual/financeira; **[D]** dados; **[I]** informação ao cidadão; **[E]** encaminhamento; **[X]** relação adversa. Base: coluna "Interage com" e tabela de arestas da v3 (6.5).
+
+| Ator | Relaciona-se com | Natureza da relação | Conf. |
+|---|---|---|---|
+| U1 Trabalhador formal | O1 URA; O2 N1; O5 158; O6 SRTE/SINE; O8 canais CAIXA; C2 Ouvidorias; N2 Judiciário; I2 Empregador | Liga e religa à URA [I]; é encaminhado ao 158 e às SRTE [E]; recebe pagamento por O8 [C]; reclama nas ouvidorias; judicializa; depende da comunicação de dispensa feita pelo empregador [D] | A (canais) / B (uso da URA) |
+| U2 Surdos e deficiência auditiva ou de fala | O8 (central 0800 726 2492, Libras no SAC e agências); O1 URA; I1 familiar | Sem acesso ao menu falado da URA; usa a central 2492 sem equivalência demonstrada [I]; depende de terceiro para ligar | A (central) / B (equivalência) |
+| U3 Dependentes da voz | O1 URA; I1 familiar; O8 rede física | A URA como único canal remoto [I] [HIPÓTESE]; intermediação familiar; deslocamento para agência | B |
+| U4 Vítima de uso indevido do CPF | O1 URA; G3 MTE; X2 Fraude de habilitação | Descobre a fraude ao consultar [I]; precisa contestar no MTE [E]; é afetada por X2 [X] | B |
+| O1 URA 0207 | U1–U4; O2 N1; F3 tecnologia; G2 Telesserviços | Informa status [I]; transborda ao N1; roda sobre a plataforma de F3; desenhada e operada por G2 | A (existência) / B (miolo) |
+| O2 Operador N1 | O1 URA; O3 N2; O4 supervisão; U1; O5 158 | Recebe o transbordo; escala ao N2; segue roteiro e metas de O4; encaminha ao MTE [E] | B (S-17) |
+| O3 Analista N2 | O2 N1; F3 (SISDE/SIISO); F1 motor | Recebe exceções; consulta sistemas; depende de dado do MTE/Dataprev (API não corroborada) [D] | B |
+| O4 Supervisão, monitoria e WFM | O2 N1; G2 Telesserviços; F2 Terceirizada | Define metas e escalas do N1; responde a G2; atua na terceirizada | B |
+| O5 Central 158 | U1; O6 SRTE; G3 MTE | Recebe o "procure o MTE"; agenda presencial nas SRTE [E]; devolve à CAIXA (S-17); acompanhada pelo Setor de Suporte do MTE | A (função) / B (devolução) |
+| O6 SRTE, regionais e SINE | U1; O5 158; G3 MTE; PI-69 | Atendimento presencial; recepcionam e analisam recursos; remetem à decisão (titular não localizado) | A |
+| O7 Back-office do MTE | F1 motor; G3 MTE; G1 CAIXA | Trata bloqueios B6 e contestações; aciona desbloqueio, que segue para a CAIXA [C] | B |
+| O8 Outros canais CAIXA | U1, U2; G1 pagador; C2 Ouvidorias; X1, X3 | Pagamento e consulta [C][I]; SAC como porta para a Ouvidoria; alvo de engenharia social e de tomada de conta [X] | A |
+| G1 CAIXA agente pagador | G3 MTE; F1 Dataprev; G2 Telesserviços; F4 RFB; C3 PF; G4 FAT; O8 canais | Contrato C07 [C]; recebe lotes [D]; governa o canal; batimento de CPF [D]; comunica indícios à PF; recebe recursos do FAT [C] | A |
+| G2 CAIXA Telesserviços | G1 pagador; O1 URA; O4 supervisão; F2 terceirizada; F3 tecnologia | Opera o 0207; desenha a URA e os roteiros; contrata atendimento humano e plataforma [C] | B (inferência) |
+| G3 MTE SPT/DGB | G4 CODEFAT; G1 CAIXA; F1 Dataprev; O5 158; O6 SRTE; C1 TCU; C2 Ouvidoria MTE | Executa a norma [N]; contratos C07 e D20 [C]; pede bloqueios [C]; coordena 158 e SRTE; recebe determinações do TCU [N]; responde no Fala.BR | A |
+| G4 CODEFAT e FAT | N1 Congresso; G3 MTE; G1 CAIXA | Recebe competência da Lei 7.998 [N]; normatiza via Res. 957 [N] [PROV-R]; o FAT repassa ao agente pagador [C] | A / M |
+| PI-69 Julgar recurso | O6 SRTE; U1 | Recebe a análise das SRTE; decide o recurso do cidadão (titular não localizado) | M |
+| C1 TCU | G3 MTE; F1 Dataprev; N1 Congresso | Determinações em acórdãos [N]; fiscaliza o contrato da Dataprev; auxilia o Congresso | A |
+| C2 Ouvidorias, CGU e BC/CMN | U1; O8 SAC; G1 CAIXA; G3 MTE | Recebem reclamações; a CGU orienta as ouvidorias [N]; o BC regula SAC e ouvidoria da CAIXA [N] | A / M |
+| C3 Polícia Federal | G1 CAIXA; X2; X3 | Recebe indícios da CAIXA; reprime fraude de habilitação e cooptação [X] | A |
+| C4 Controle latente | G1 CAIXA; G3 MTE; F3 telecom; X1 | Senacon (SAC), ANPD (dados), Anatel (numeração e spoofing), MP/DPU (direitos coletivos): poder sem ação localizada | B |
+| F1 Dataprev e motor | G3 MTE; G1 CAIXA; F4 bases; O7 back-office; C1 TCU | Contrato D20 [C]; lotes à CAIXA [D]; consome eSocial/CNIS [D]; bloqueios tratados pelo back-office; auditada pelo TCU | A / M |
+| F2 Terceirizada | G2 Telesserviços; O2 N1; O4 supervisão; V1 sindicatos | Contratada para o atendimento humano [C]; emprega os operadores; relação trabalhista com sindicatos | B |
+| F3 Tecnologia de contact center | G2 Telesserviços; O1 URA; O3 N2; C4 Anatel | Fornece URA, ACD, gravação e SISDE/SIISO; numeração regulada pela Anatel | B |
+| F4 Bases de origem | I2 Empregador; F1 Dataprev; G1 CAIXA | Recebe dados do empregador [D]; alimenta a aferição [D]; a RFB valida CPF para a CAIXA [D] | A |
+| I1 Intermediário familiar | U2, U3; O1 URA | Liga ou usa serviço por outra pessoa [HIPÓTESE]; possível vetor de fraude | M |
+| I2 Empregador, RH e contador | F4 bases; U1 | Comunica a dispensa ao eSocial e ao Empregador Web [D]; a duplicidade gera bloqueios que chegam ao U1 | A |
+| I3 Advogados e despachantes | U1; N2 Judiciário | Representam o cidadão na judicialização [HIPÓTESE]; ganham com a complexidade | B |
+| I4 Blogs e sites | U1; X1 | Informação divergente sobre o canal [I]; ambiente explorável por falsas centrais | M / B |
+| N1 Congresso | G4 CODEFAT; C1 TCU | Legisla (Lei 7.998, Lei 15.399) [N]; recebe auxílio do TCU | A |
+| N2 Judiciário | U1; G1 CAIXA; G3 MTE; I3 | Decide caso a caso; bloqueio B5 e reemissão (S-17, [PROV-R]); recebe as ações dos advogados | M |
+| V1 Sindicatos | F2 terceirizada; G1 CAIXA; G4 CODEFAT | Representam operadores e bancários (greve em set/2026); bancada dos trabalhadores no CODEFAT [INFERÊNCIA] | M / B |
+| V2 Plataformas de reclamação | U1; G3 MTE; G1 CAIXA | Publicizam queixas; amostra recai sobre o MTE e ex-empregadores | B |
+| V3 Controle social e conselhos de usuários | G3 MTE; G1 CAIXA; C2 | Podem pedir dados via LAI e cobrar via Lei 13.460 [HIPÓTESE] | B |
+| V4 Academia (S-17) | O1 URA; G1 CAIXA | Analisou o painel da URA; única fonte do miolo do canal | B |
+| X1 Engenharia social | U1, U3; O8 canais | Falsa central e spoofing do 0800 contra o cidadão [X] | B |
+| X2 Fraude de habilitação | F4 bases; F1 motor; C3 PF; U4 | Vínculos fictícios inseridos nas bases [X]; motivam a Análise de Riscos; reprimidos pela PF; criam vítimas de CPF | A |
+| X3 Cooptação e tomada de conta | O8 canais; G1 CAIXA; C3 PF | Acesso indevido a contas CAIXA Tem [X]; investigados pela PF | A / B |
+
 **Leitura do mapa.**
 1. **A informação de "por quê" nunca chega à linha de frente da CAIXA.** O único fluxo documentado do motor para a CAIXA são **lotes** de pagamento (A). Motivo de bloqueio ou indeferimento em tempo real não tem caminho documentado (a API SIISO → SISDE é alegação de S-17).
 2. **O ciclo** Cidadão → URA → N1 → 158 → Cidadão → URA fecha sem passar por quem decide. Só o caminho 158 → SRTE → PI-69 chega perto da decisão, e termina num papel sem titular.
